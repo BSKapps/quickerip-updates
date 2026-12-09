@@ -6,6 +6,43 @@
         <description>Quicker IP update feed</description>
         <language>en</language>
         <item>
+            <title>2.12</title>
+            <pubDate>Wed, 09 Dec 2026 12:45:09 +1100</pubDate>
+            <sparkle:version>28</sparkle:version>
+            <sparkle:shortVersionString>2.12</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p style="font-weight:600;margin:12px 0 6px">What's New</p>
+<ul>
+<li style="margin-bottom:6px">Listen for IP: plug into a device, pick Listen for IP from the port's Scan menu, and its address shows the moment it announces itself, even on another subnet. Join Subnet is one right-click away</li>
+<li style="margin-bottom:6px">LAN Scan and Range Scan results open as the scan starts and fill in as devices answer; LAN Scan also lists devices with no address yet</li>
+<li style="margin-bottom:6px">Scan names far more gear: Dante devices by make and model, Allen &amp; Heath SQ, Q-SYS, MikroTik, Ubiquiti and Tessera, and computers by their own name</li>
+<li style="margin-bottom:6px">Scan marks the Gateway and DHCP Server, and warns when two DHCP servers answer on one network</li>
+<li style="margin-bottom:6px">Scan Results: Cmd-A selects every row and Cmd-C copies them</li>
+<li style="margin-bottom:6px">Speed Test results open as the test starts and fill in live, with bigger Download and Upload, the time counting up and the Wi-Fi SSID under Adapter</li>
+<li style="margin-bottom:6px">Connected and Disconnected notifications arrive straight away on every adapter</li>
+<li style="margin-bottom:6px">Join Subnet and the address-in-use check work on a port with no address</li>
+<li style="margin-bottom:6px">Edit Presets, Edit Locations and the Guide drag taller</li>
+</ul>
+<p style="font-weight:600;margin:12px 0 6px">Fixes</p>
+<ul>
+<li style="margin-bottom:6px">Speed Test Ping and Jitter read like a plain ping instead of reading high, and the Loaded grade is stricter</li>
+<li style="margin-bottom:6px">Live Speed totals no longer wrap at 4 GB, and the menu bar no longer flashes a false spike</li>
+<li style="margin-bottom:6px">On a busy network the Scan menu opens beside the pointer instead of jumping to the top of the screen</li>
+<li style="margin-bottom:6px">A wired port with its link down says No link in the Scan menu</li>
+<li style="margin-bottom:6px">A Shure MXWANI is no longer flagged as an IP conflict</li>
+<li style="margin-bottom:6px">LAN Scan no longer marks a device on an added address's subnet as on another subnet</li>
+<li style="margin-bottom:6px">Quicker IP no longer builds up open system files over a long session</li>
+<li style="margin-bottom:6px">Quicker IP asks for your admin password once after this update</li>
+</ul>
+<p style="font-weight:600;margin:12px 0 6px">Known Issues</p>
+<ul>
+<li style="margin-bottom:6px">None known</li>
+</ul>
+            ]]></description>
+            <enclosure url="https://github.com/BSKapps/quickerip-updates/releases/download/v2.12/Quicker.IP.2.12.zip" length="5694051" type="application/octet-stream" sparkle:edSignature="yLHXw3yP2ZB7EbIplnX1m36rb8xn+A57U72+44zunRyve53yIKQTIoR96aM++VJg+rDKB6BA0R9uFO+e5QHyDw=="/>
+        </item>
+        <item>
             <title>2.11</title>
             <pubDate>Thu, 01 Oct 2026 08:09:41 +1000</pubDate>
             <sparkle:version>27</sparkle:version>
